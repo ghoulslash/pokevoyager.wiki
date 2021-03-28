@@ -5,11 +5,13 @@
 
 <body>
 
+<p>
     <img src="images/pokemon_voyager.png">
 
     <br>
 
     Story by <b>Ghoulslash</b> and <b>Klemniops</b>.
+</p>
 
 <div class="heading">
 Development
