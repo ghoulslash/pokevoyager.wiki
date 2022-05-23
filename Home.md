@@ -1,1 +1,1 @@
-Welcome to the pokevoyager wiki!
+[Click here for the pokevoyager wiki](https://ghoulslash.github.io/pokevoyager/)
