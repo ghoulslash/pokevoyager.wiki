@@ -1,1 +1,1 @@
-[Click here for the pokevoyager wiki](https://ghoulslash.github.io/pokevoyager/)
+[Click here for the pokevoyager frontier demo wiki](https://ghoulslash.github.io/pokevoyager/0.4/frontier_demo)
